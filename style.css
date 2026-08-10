@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f0f2f5;
+    color: #333;
+    padding: 40px 20px;
+}
+
+.container{
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    overflow: hidden;
+}
+
+header{
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 40px 30px;
+}
+
+header h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header h2{
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+header p{
+    line-height: 1.6;
+}
+
+.card{
+    padding: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+.card:last-child{
+    border-bottom: none;
+}
+
+.card h3{
+    color: #0d47a1;
+    margin-bottom: 20px;
+    font-size: 24px;
+    border-bottom: 2px solid #0d47a1;
+    padding-bottom: 8px;
+}
+
+.experiencia,
+.formacao{
+    margin-bottom: 20px;
+}
+
+.experiencia h4,
+.formacao h4{
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.experiencia p,
+.formacao p,
+.card p{
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+strong{
+    color: #0d47a1;
+}
+
+@media (max-width: 768px){
+
+    body{
+        padding: 15px;
+    }
+
+    header{
+        padding: 30px 20px;
+    }
+
+    header h1{
+        font-size: 28px;
+    }
+
+    header h2{
+        font-size: 18px;
+    }
+
+    .card{
+        padding: 20px;
+    }
+
+}
